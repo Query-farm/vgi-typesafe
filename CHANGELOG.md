@@ -2,6 +2,13 @@
 
 All notable changes to `vgi-typesafe` are documented here.
 
+## 0.4.1 (2026-11-29)
+
+- Container image `ghcr.io/query-farm/vgi-typesafe` (Dockerfile + docker-entrypoint.sh): HTTP on `$PORT`
+  by default, `stdio` for on-host use; runs as a non-root user with a writable home. Built,
+  smoke-tested and published by `.github/workflows/docker-publish.yml` (tag `vX.Y.Z` ->
+  `:X.Y.Z`/`:X.Y`/`:latest`, main -> `:edge`), so Orchard can host the worker.
+
 ## 0.4.0 (2026-11-25)
 
 - Speaks VGI protocol 3.4: require vgi-python `>=0.55.1,<0.56`; uv.lock re-locked. This release
