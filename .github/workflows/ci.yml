@@ -3,7 +3,9 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore: [README.md]
   pull_request:
+    paths-ignore: [README.md]
   workflow_dispatch:
   # release.yml gates a release on this whole suite via `uses: ./.github/workflows/ci.yml`.
   workflow_call:
